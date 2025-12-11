@@ -1,0 +1,34 @@
+:root {
+    --color-yellow: #FFCF6D;
+    --color-red: #E96559;
+    --color-green: #19698C;
+    --color-black: #1B0A36;
+    --color-bg: #8881AA;
+}
+
+@font-face {
+	font-display: swap; 
+    font-family: "StarseedPro";
+    src: url('./font/StarseedPro.woff2') format("woff2");
+}
+
+html, body {
+    margin: 0;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile-screen {
+    width: 390px;
+    height: 844px;
+    border-radius: 40px;
+    overflow: hidden;
+    font-family: "StarseedPro";
+    color: white;
+}
+
