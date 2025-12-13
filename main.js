@@ -12,7 +12,7 @@ Crafty.defineScene('Loading', function() {
     Crafty.background('#1B0A36');
     Crafty.c('LoadingText', {
         init: function() {
-            this.addComponent('2D, DOM, Text');
+            this.addComponent('2D, DOM, Text, Mouse');
             this.w = 100;
             this.h = 100;
             this.textFont({
@@ -23,6 +23,13 @@ Crafty.defineScene('Loading', function() {
             this.text('loading...');
             this.x = (gameWidth / 2) - (this.w / 2);
             this.y = (gameHeight / 2) - (this.h / 2);
+        },
+        events: {
+            'Click': function() {
+                Crafty.load(assetsObj, function() {
+                    Crafty.enterScene('Game');
+                });
+            }
         }
     });
     Crafty.e('LoadingText');
@@ -34,9 +41,7 @@ Crafty.defineScene('Loading', function() {
             'die': './sounds/sfx_die.wav'
         }
     }
-    Crafty.load(assetsObj, function() {
-        Crafty.scene('Game');
-    });
+    
 });
 
 Crafty.defineScene('Game', function() {
