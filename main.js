@@ -35,7 +35,7 @@ Crafty.defineScene('Loading', function() {
         }
     }
     Crafty.load(assetsObj, function() {
-        Crafty.enterScene('Game');
+        Crafty.scene('Game');
     });
 });
 
