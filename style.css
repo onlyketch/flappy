@@ -17,18 +17,16 @@ html, body {
 }
 
 body {
+    max-width: 440px;
     height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 }
 
-.mobile-screen {
+/* .mobile-screen {
     width: 390px;
     height: 844px;
     border-radius: 40px;
     overflow: hidden;
     font-family: "StarseedPro";
     color: white;
-}
+} */
 
