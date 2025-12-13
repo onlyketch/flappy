@@ -3,9 +3,6 @@ const gameHeight = document.body.clientHeight;
 const gameElement = document.getElementById('game');
 
 Crafty.init(gameWidth, gameHeight, gameElement);
-Crafty.timer.FPS(60);
-Crafty.timer.steptype('variable');
-Crafty.pixelart(true);
 
 
 Crafty.defineScene('Loading', function() {
